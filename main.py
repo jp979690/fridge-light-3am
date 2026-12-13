@@ -2,6 +2,7 @@
 
 At most 160 characters, naming the leftover, the excuse given in the
 moment, and who gets blamed at breakfast — with a turn at the end.
+Revised after a first run so the spoon carries the final clause.
 """
 
 import os
